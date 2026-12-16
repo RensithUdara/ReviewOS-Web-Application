@@ -6,6 +6,4 @@ dist
 coverage
 *.log
 .env.example
-.env
-.env.local
-.env.production
+config.bat
